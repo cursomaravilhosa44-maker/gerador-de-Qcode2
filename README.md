@@ -1,0 +1,1 @@
+# gerador-de-Qcode2
